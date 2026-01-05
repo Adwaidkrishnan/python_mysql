@@ -1,0 +1,9 @@
+#list
+players=[
+    ["cristiano","benzema","bale"],
+    ["kroos","modric","casemiro"],
+    ["marcelo","ramos","pepe"]
+]
+print(players[0][0])
+print(players[1][1])
+print(players[2][2])

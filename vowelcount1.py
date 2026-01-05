@@ -1,0 +1,14 @@
+def vowel_count(word):
+    count=0
+
+    VOWELS="aeiou"
+    for ch in word.casefold():
+        if ch in VOWELS:
+            count+=1
+
+    return count
+    
+
+
+print(vowel_count("Adwaid"))
+print(vowel_count("vennikkal"))
